@@ -8,13 +8,13 @@
 
 ## Быстрая установка
 ```bash
-curl -fsSL https://raw.githubusercontent.com/ziki26/3x-ui-skill-gemini/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/ziki2607/3x-ui-skill-gemini/main/install.sh | bash
 ```
 
 Или вручную:
 
 ```bash
-git clone https://github.com/ziki26/3x-ui-skill-gemini.git
+git clone https://github.com/ziki2607/3x-ui-skill-gemini.git
 mkdir -p ~/.gemini/skills
 cp -r 3x-ui-skill-gemini/skill ~/.gemini/skills/3x-ui-setup
 rm -rf 3x-ui-skill-gemini

@@ -3,7 +3,7 @@ set -euo pipefail
 
 SKILL_NAME="3x-ui-setup"
 SKILL_DIR="${HOME}/.gemini/skills/${SKILL_NAME}"
-REPO_URL="https://github.com/ziki26/3x-ui-skill-gemini"
+REPO_URL="https://github.com/ziki2607/3x-ui-skill-gemini"
 
 echo "=== 3x-ui-setup skill installer (Gemini CLI) ==="
 echo ""
